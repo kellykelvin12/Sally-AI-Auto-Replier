@@ -7,3 +7,16 @@ Get a 7-day Pro trial on first launch, then Free Forever with 50 automatic repli
 Use the **SallyCustomer.exe** asset. GitHub's automatic ZIP and TAR archives contain only the public guide and demo files. They do not install Sally. This portable EXE is unsigned. Check the SHA-256 against the release before opening.
 
 Independent software from Sally Enterprises. Unofficial WhatsApp Web automation. No affiliation with WhatsApp or Meta. Use only with permission and follow applicable platform rules.
+
+## Local AI setup on Windows
+
+[Download the official Ollama installer](https://ollama.com/download/OllamaSetup.exe) · [Ollama installation page](https://ollama.com/download/windows)
+
+Start Ollama, open Sally → AI → Local model downloads, then choose one model. Wait for completion and press **Test AI**. For manual installation, run one command in PowerShell and use **Scan models**.
+
+| Model | Approx. size | PowerShell |
+|---|---:|---|
+| [Qwen 2.5 0.5B](https://ollama.com/library/qwen2.5:0.5b) | 398 MB | `ollama pull qwen2.5:0.5b` |
+| [Llama 3.2 1B](https://ollama.com/library/llama3.2:1b) | 1.3 GB | `ollama pull llama3.2:1b` |
+
+Models and the Ollama application come from their official sources. Use manual review while testing small models.
