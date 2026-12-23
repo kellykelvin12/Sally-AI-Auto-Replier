@@ -18,5 +18,8 @@ Start Ollama, open Sally → AI → Local model downloads, then choose one model
 |---|---:|---|
 | [Qwen 2.5 0.5B](https://ollama.com/library/qwen2.5:0.5b) | 398 MB | `ollama pull qwen2.5:0.5b` |
 | [Llama 3.2 1B](https://ollama.com/library/llama3.2:1b) | 1.3 GB | `ollama pull llama3.2:1b` |
+| [Gemma 4 E4B](https://ollama.com/library/gemma4:e4b) | ~6.6 GB | `ollama pull gemma4:e4b` |
+
+If a model is already installed, select **Scan models** in Sally and choose it.
 
 Models and the Ollama application come from their official sources. Use manual review while testing small models.
